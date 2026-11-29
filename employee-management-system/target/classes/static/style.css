@@ -1,0 +1,386 @@
+/* =========================================
+   EMPLOYEE MANAGEMENT SYSTEM - MODERN UI
+========================================= */
+
+/* ===== General Page Styling ===== */
+
+body {
+    background: #f4f7fb;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+.container {
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+h2 {
+    font-weight: 700;
+    color: #172554;
+    letter-spacing: -0.5px;
+}
+
+h5 {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* ===== Navigation Bar ===== */
+
+.navbar {
+    background: linear-gradient(120deg, #0f172a, #1e40af) !important;
+    padding: 16px 0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #ffffff !important;
+}
+
+/* ===== Dashboard Heading ===== */
+
+.container h2 {
+    margin-bottom: 8px;
+}
+
+.container > .d-flex {
+    margin-bottom: 24px;
+}
+
+/* ===== Dashboard Cards ===== */
+
+.card {
+    border: 1px solid #e8edf5;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-body h3 {
+    font-weight: 800;
+    color: #2563eb;
+    margin-top: 12px;
+    margin-bottom: 0;
+    font-size: 30px;
+}
+
+.card-body h5 {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* ===== Card Headers ===== */
+
+.card-header {
+    background: #ffffff;
+    padding: 18px 22px;
+    border-bottom: 1px solid #edf1f7;
+    border-radius: 16px 16px 0 0 !important;
+}
+
+.card-header h5 {
+    margin-bottom: 0;
+    font-weight: 700;
+}
+
+/* ===== Buttons ===== */
+
+.btn {
+    border-radius: 9px;
+    padding: 9px 16px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.btn-warning {
+    background-color: #f59e0b;
+    border-color: #f59e0b;
+    color: #ffffff;
+}
+
+.btn-warning:hover {
+    background-color: #d97706;
+    border-color: #d97706;
+    color: #ffffff;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    border-color: #ef4444;
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+.btn-success {
+    background-color: #16a34a;
+    border-color: #16a34a;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* ===== Employee Table ===== */
+
+.table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8fafc;
+    color: #64748b;
+    padding: 15px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table tbody td {
+    padding: 15px;
+    color: #334155;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f6ff;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Employee action buttons */
+
+.table .btn {
+    padding: 6px 11px;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+/* ===== Table Responsive Container ===== */
+
+.table-responsive {
+    border-radius: 0 0 16px 16px;
+}
+
+/* ===== Input Fields ===== */
+
+.form-control,
+.form-select {
+    border-radius: 9px;
+    padding: 10px 13px;
+    border: 1px solid #dbe3ef;
+    color: #334155;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ===== Labels ===== */
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 7px;
+}
+
+/* ===== Report Section ===== */
+
+#prefixInput,
+#experienceInput,
+#salaryInput {
+    min-height: 42px;
+}
+
+#prefixReportBtn,
+#experienceReportBtn,
+#salaryReportBtn,
+#showAllBtn {
+    margin-top: 2px;
+}
+
+/* ===== Modal Styling ===== */
+
+.modal-content {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+    overflow: hidden;
+}
+
+.modal-header {
+    background: linear-gradient(120deg, #172554, #1e40af);
+    color: #ffffff;
+    padding: 20px 24px;
+    border-bottom: none;
+}
+
+.modal-header .modal-title {
+    font-weight: 700;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid #edf1f7;
+}
+
+/* ===== Alerts / Empty State ===== */
+
+.text-muted {
+    color: #94a3b8 !important;
+}
+
+/* ===== Focus Accessibility ===== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding-top: 18px;
+        padding-bottom: 25px;
+    }
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .card {
+        border-radius: 13px;
+    }
+
+    .card-body {
+        padding: 17px;
+    }
+
+    .card-body h3 {
+        font-size: 26px;
+    }
+
+    .card-header {
+        padding: 15px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 11px;
+    }
+
+    #addEmployeeBtn {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .modal-body {
+        padding: 18px;
+    }
+
+    .modal-header {
+        padding: 17px 18px;
+    }
+
+    .modal-footer {
+        padding: 14px 18px;
+    }
+
+}
+
+/* ===== Small Mobile Screens ===== */
+
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .card-body h3 {
+        font-size: 24px;
+    }
+
+}

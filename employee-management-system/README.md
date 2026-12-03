@@ -183,10 +183,9 @@ The frontend is located in:
 
 ## Author
 
-**Sampath Poojary**
+**Varun K.M**
 
-- GitHub: [poojarysampath8-del](https://github.com/poojarysampath8-del)
-- LinkedIn: [sampath-poojary-b87671309](https://www.linkedin.com/in/sampath-poojary-b87671309/)
+- GitHub: https://employee-management-system-production-91745d74.up.railway.app/
 
 ---
 

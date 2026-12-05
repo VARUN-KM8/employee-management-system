@@ -1,16 +1,13 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>PeopleDesk | Employee Management</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 
 <body>
@@ -19,7 +16,6 @@
     <nav class="topbar">
         <div class="brand">
             <span class="brand-mark">P</span>
-
             <div>
                 <strong>PeopleDesk</strong>
                 <small>EMPLOYEE MANAGEMENT</small>
@@ -33,12 +29,10 @@
         </span>
     </nav>
 
-
     <main class="container-xl page-wrap">
 
         <!-- Hero Section -->
         <section class="hero">
-
             <div>
                 <p class="eyebrow">
                     <span class="eyebrow-dot"></span>
@@ -61,9 +55,7 @@
             <button class="btn add-btn" id="addEmployeeBtn">
                 <span>＋</span> Add employee
             </button>
-
         </section>
-
 
         <!-- Statistics Section -->
         <section class="stats row g-3">
@@ -75,15 +67,10 @@
                         Total employees
                         <span class="stat-trend">TEAM</span>
                     </div>
-
                     <div class="stat-number" id="totalEmployees">0</div>
-
-                    <div class="stat-foot">
-                        Registered team members
-                    </div>
+                    <div class="stat-foot">Registered team members</div>
                 </article>
             </div>
-
 
             <div class="col-md-4">
                 <article class="stat-card">
@@ -91,15 +78,10 @@
                         <span class="stat-icon blue">♂</span>
                         Male employees
                     </div>
-
                     <div class="stat-number" id="maleEmployees">0</div>
-
-                    <div class="stat-foot">
-                        Current records
-                    </div>
+                    <div class="stat-foot">Current records</div>
                 </article>
             </div>
-
 
             <div class="col-md-4">
                 <article class="stat-card">
@@ -107,28 +89,18 @@
                         <span class="stat-icon rose">♀</span>
                         Female employees
                     </div>
-
                     <div class="stat-number" id="femaleEmployees">0</div>
-
-                    <div class="stat-foot">
-                        Current records
-                    </div>
+                    <div class="stat-foot">Current records</div>
                 </article>
             </div>
 
         </section>
 
-
         <!-- Employee Directory -->
         <section class="panel records-panel">
-
             <div class="panel-heading">
-
                 <div>
-                    <h2 id="employeeRecordsTitle">
-                        Employee directory
-                    </h2>
-
+                    <h2 id="employeeRecordsTitle">Employee directory</h2>
                     <p id="recordsHint">
                         Manage your team and review employee information
                     </p>
@@ -138,14 +110,10 @@
                     <i></i> Live records
                     <b id="tableCount">0 records</b>
                 </span>
-
             </div>
 
-
             <div class="table-responsive">
-
                 <table class="table">
-
                     <thead>
                         <tr>
                             <th>TEAM MEMBER</th>
@@ -158,47 +126,32 @@
                     </thead>
 
                     <tbody id="employeeTableBody">
-
                         <tr>
                             <td colspan="6" class="empty-cell">
                                 Loading your team…
                             </td>
                         </tr>
-
                     </tbody>
-
                 </table>
-
             </div>
-
         </section>
-
 
         <!-- Quick Reports -->
         <section class="panel reports">
-
             <div class="panel-heading">
-
                 <div>
                     <h2>Quick reports</h2>
-
-                    <p>
-                        Filter records by name, experience or salary
-                    </p>
+                    <p>Filter records by name, experience or salary</p>
                 </div>
-
                 <span class="report-tag">INSIGHTS</span>
-
             </div>
-
 
             <div class="row g-3">
 
                 <div class="col-lg-4">
-                    <label class="form-label">
+                    <label class="form-label" for="prefixInput">
                         Name starts with
                     </label>
-
                     <input
                         type="text"
                         class="form-control"
@@ -206,12 +159,10 @@
                         placeholder="Enter first letter">
                 </div>
 
-
                 <div class="col-lg-4">
-                    <label class="form-label">
+                    <label class="form-label" for="experienceInput">
                         Minimum experience (years)
                     </label>
-
                     <input
                         type="number"
                         class="form-control"
@@ -220,12 +171,10 @@
                         placeholder="e.g. 3">
                 </div>
 
-
                 <div class="col-lg-4">
-                    <label class="form-label">
+                    <label class="form-label" for="salaryInput">
                         Minimum salary (₹)
                     </label>
-
                     <input
                         type="number"
                         class="form-control"
@@ -236,9 +185,7 @@
 
             </div>
 
-
             <div class="report-actions">
-
                 <button class="btn btn-outline-primary" id="prefixReportBtn">
                     Name report
                 </button>
@@ -254,11 +201,8 @@
                 <button class="btn btn-light" id="showAllBtn">
                     ↺ Show all
                 </button>
-
             </div>
-
         </section>
-
 
         <!-- Footer -->
         <footer>
@@ -268,22 +212,15 @@
 
     </main>
 
-
     <!-- Employee Add/Edit Modal -->
     <div class="modal fade" id="employeeModal" tabindex="-1">
-
         <div class="modal-dialog modal-dialog-centered">
-
             <div class="modal-content">
 
                 <!-- Modal Header -->
                 <div class="modal-header">
-
                     <div>
-                        <p class="modal-kicker">
-                            EMPLOYEE PROFILE
-                        </p>
-
+                        <p class="modal-kicker">EMPLOYEE PROFILE</p>
                         <h5 class="modal-title" id="employeeModalTitle">
                             Add employee
                         </h5>
@@ -292,23 +229,19 @@
                     <button
                         type="button"
                         class="btn-close"
-                        data-bs-dismiss="modal">
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
                     </button>
-
                 </div>
-
 
                 <!-- Modal Body -->
                 <div class="modal-body">
-
                     <form id="employeeForm">
 
                         <input type="hidden" id="empNo">
 
-
                         <!-- Employee Name -->
                         <div class="mb-3">
-
                             <label class="form-label" for="empName">
                                 Full name
                             </label>
@@ -323,13 +256,10 @@
                                 title="Only uppercase and lowercase English letters are allowed. Spaces and special characters are not allowed."
                                 placeholder="Enter employee name"
                                 autocomplete="off">
-
                         </div>
-
 
                         <!-- Date of Joining -->
                         <div class="mb-3">
-
                             <label class="form-label" for="doj">
                                 Date of joining
                             </label>
@@ -339,77 +269,47 @@
                                 class="form-control"
                                 id="doj"
                                 required>
-
                         </div>
-
 
                         <!-- Gender Radio Buttons -->
                         <div class="mb-3">
+                            <span class="form-label d-block">Gender</span>
 
-                            <label class="form-label d-block">
-                                Gender
-                            </label>
+                            <div class="gender-options">
 
-                            <div class="form-check form-check-inline">
+                                <label for="genderMale">
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        id="genderMale"
+                                        value="Male"
+                                        required>
+                                    <span>Male</span>
+                                </label>
 
-                                <input
-                                    class="form-check-input"
-                                    type="radio"
-                                    name="gender"
-                                    id="genderMale"
-                                    value="Male"
-                                    required>
+                                <label for="genderFemale">
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        id="genderFemale"
+                                        value="Female">
+                                    <span>Female</span>
+                                </label>
 
-                                <label
-                                    class="form-check-label"
-                                    for="genderMale">
-                                    Male
+                                <label for="genderOther">
+                                    <input
+                                        type="radio"
+                                        name="gender"
+                                        id="genderOther"
+                                        value="Other">
+                                    <span>Other</span>
                                 </label>
 
                             </div>
-
-
-                            <div class="form-check form-check-inline">
-
-                                <input
-                                    class="form-check-input"
-                                    type="radio"
-                                    name="gender"
-                                    id="genderFemale"
-                                    value="Female">
-
-                                <label
-                                    class="form-check-label"
-                                    for="genderFemale">
-                                    Female
-                                </label>
-
-                            </div>
-
-
-                            <div class="form-check form-check-inline">
-
-                                <input
-                                    class="form-check-input"
-                                    type="radio"
-                                    name="gender"
-                                    id="genderOther"
-                                    value="Other">
-
-                                <label
-                                    class="form-check-label"
-                                    for="genderOther">
-                                    Other
-                                </label>
-
-                            </div>
-
                         </div>
-
 
                         <!-- Monthly Salary -->
                         <div class="mb-4">
-
                             <label class="form-label" for="bsalary">
                                 Basic monthly salary (₹)
                             </label>
@@ -422,13 +322,10 @@
                                 step="0.01"
                                 required
                                 placeholder="Enter salary">
-
                         </div>
-
 
                         <!-- Modal Buttons -->
                         <div class="modal-actions">
-
                             <button
                                 type="button"
                                 class="btn btn-light"
@@ -442,19 +339,14 @@
                                 class="btn add-btn">
                                 Create employee
                             </button>
-
                         </div>
 
                     </form>
-
                 </div>
 
             </div>
-
         </div>
-
     </div>
-
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
